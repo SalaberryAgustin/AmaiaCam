@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AmaiaCam" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_coral</item>
+        <item name="colorPrimaryVariant">#E05555</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSurface">@color/card_white</item>
+        <item name="android:windowBackground">@color/bg_cream</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background circle coral -->
+    <path
+        android:fillColor="#FF6B6B"
+        android:pathData="M0,0 L108,0 L108,108 L0,108 Z"/>
+
+    <!-- Camera body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,38 C22,33.6 25.6,30 30,30 L78,30 C82.4,30 86,33.6 86,38 L86,74 C86,78.4 82.4,82 78,82 L30,82 C25.6,82 22,78.4 22,74 Z"/>
+
+    <!-- Camera notch (top center) -->
+    <path
+        android:fillColor="#FF6B6B"
+        android:pathData="M42,30 L66,30 L66,38 C66,38 60,42 54,42 C48,42 42,38 42,38 Z"/>
+
+    <!-- Lens outer ring -->
+    <path
+        android:fillColor="#FFE8E8"
+        android:pathData="M54,56 m-16,0 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0"/>
+
+    <!-- Lens inner - smile face -->
+    <!-- Eyes -->
+    <path
+        android:fillColor="#FF6B6B"
+        android:pathData="M48,52 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
+    <path
+        android:fillColor="#FF6B6B"
+        android:pathData="M60,52 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
+
+    <!-- Smile arc -->
+    <path
+        android:strokeColor="#FF6B6B"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M47,58 Q54,64 61,58"/>
+
+    <!-- Flash dot top right of camera -->
+    <path
+        android:fillColor="#FFE66D"
+        android:pathData="M74,36 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/>
+
+</vector>
