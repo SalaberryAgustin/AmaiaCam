@@ -2,7 +2,8 @@ name: Build APK
 
 on:
   push:
-    branches: [ main ]
+    tags:
+      - 'v*'             # ← CAMBIADO: solo se dispara con tags como v1.0, v1.1
   workflow_dispatch:
 
 jobs:
@@ -27,9 +28,14 @@ jobs:
       - name: Compilar APK Release
         run: ./gradlew assembleRelease
 
-      - name: Subir APK
+      - name: Subir APK como artifact      # ← se mantiene como respaldo
         uses: actions/upload-artifact@v4
         with:
-          name: AmaiaCam-APK
+          name: AmaiaScratch-APK
           path: app/build/outputs/apk/release/app-release*.apk
           retention-days: 30
+
+      - name: Adjuntar APK al Release      # ← NUEVO
+        uses: softprops/action-gh-release@v2
+        with:
+          files: app/build/outputs/apk/release/app-release*.apk
